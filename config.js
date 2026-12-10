@@ -4,7 +4,7 @@ window.MM_CONFIG = {
   whatsappNumber: "",
   // Optional – shown in the contact section when filled in
   email: "",
-  instagramUrl: "",
-  facebookUrl: "",
+  instagramUrl: "https://www.instagram.com/mmclothing2298/",
+  facebookUrl: "https://www.facebook.com/profile.php?id=61597289756761",
   currency: "Rs."
 };

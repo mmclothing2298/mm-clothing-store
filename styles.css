@@ -154,3 +154,6 @@ p{margin:0 0 1rem}
   .cart-button{margin-top:.5rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.footer-social{display:inline-flex;gap:1.4rem}
+.footer-social a{color:#d6d1c6}

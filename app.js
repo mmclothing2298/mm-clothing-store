@@ -120,6 +120,7 @@
   if(CFG.facebookUrl)social.push('<a href="'+esc(CFG.facebookUrl)+'" target="_blank" rel="noopener">Facebook</a>');
   if(CFG.email)social.push('<a href="mailto:'+esc(CFG.email)+'">'+esc(CFG.email)+'</a>');
   $("#socialLinks").innerHTML=social.join("");
+  var fs=$("#footerSocial");if(fs)fs.innerHTML=social.filter(function(s){return s.indexOf("mailto:")<0}).join("");
   $("#year").textContent=new Date().getFullYear();
 
   renderGrid("all");renderCart();
