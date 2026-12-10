@@ -1,17 +1,10 @@
-/*
-  MM CLOTHING SITE SETTINGS
-  Replace the placeholder with the business WhatsApp number in international
-  format, digits only. Example format for Pakistan: 923001234567
-  Do not include +, spaces, or hyphens.
-*/
+// MM Clothing – business settings. Edit this file only.
 window.MM_CONFIG = {
-  brandName: "MM Clothing",
-  whatsappNumber: "", // Add your business number before accepting orders.
-  currency: "PKR",
-  currencySymbol: "Rs.",
+  // WhatsApp number in international format, digits only. Example: "923001234567" (Pakistan: 92 + number without the leading 0)
+  whatsappNumber: "",
+  // Optional – shown in the contact section when filled in
+  email: "",
   instagramUrl: "",
   facebookUrl: "",
-  tiktokUrl: "",
-  youtubeUrl: "",
-  email: ""
+  currency: "Rs."
 };

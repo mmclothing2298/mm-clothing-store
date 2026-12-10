@@ -4,9 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171613">
-  <meta name="description" content="Discover thoughtfully selected unstitched three-piece suits at MM Clothing. Explore our women's Eastern wear collection.">
+  <meta name="description" content="Unstitched women's three-piece suits in lawn, doria and brosha – embroidered and printed Eastern wear from MM Clothing, an independent Pakistani label.">
   <meta name="robots" content="index,follow">
-  <title>MM Clothing | Women's Three-Piece Suits</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MM Clothing | Women's Unstitched Three-Piece Suits">
+  <meta property="og:description" content="Embroidered and printed unstitched suits. Orders confirmed personally on WhatsApp.">
+  <meta property="og:image" content="assets/products/mm-003-1.jpg">
+  <title>MM Clothing | Women's Unstitched Three-Piece Suits</title>
   <link rel="icon" href="mm-monogram.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,17 +18,19 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="announcement">A considered collection of women's Eastern wear</div>
+  <a class="skip-link" href="#collection">Skip to the collection</a>
+  <div class="announcement">Unstitched three-piece suits. Every order is confirmed personally on WhatsApp.</div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="MM Clothing home">
-      <img src="mm-monogram.jpg" alt="MM Clothing monogram" class="brand-mark">
+      <img src="mm-monogram.jpg" alt="" class="brand-mark" width="40" height="40">
       <span class="brand-name">MM <span>CLOTHING</span></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="main-nav" id="mainNav">
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">&#9776;</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
       <a href="#home">Home</a>
       <a href="#collection">Collection</a>
-      <a href="#story">Our Story</a>
+      <a href="#ordering">How to order</a>
+      <a href="#story">Our story</a>
       <a href="#contact">Contact</a>
       <button class="cart-button" id="openCart" type="button">Bag <span id="cartCount">0</span></button>
     </nav>
@@ -33,78 +39,121 @@
   <main>
     <section class="hero" id="home">
       <div class="hero-copy">
-        <p class="eyebrow">MM CLOTHING · WOMEN'S EASTERN WEAR</p>
-        <h1>Elegance in<br><em>every detail.</em></h1>
-        <p class="hero-text">Thoughtfully selected unstitched three-piece suits for moments, celebrations and everyday style.</p>
-        <a class="button button-dark" href="#collection">Explore the collection <span>↗</span></a>
-        <p class="hero-note">A growing independent Pakistani clothing label.</p>
-      </div>
-      <div class="hero-art" aria-label="Abstract warm neutral fabric-inspired artwork">
-        <div class="art-frame">
-          <div class="art-sun"></div><div class="art-arch"></div>
-          <div class="art-caption">THE ART OF<br>GETTING DRESSED</div>
-          <div class="art-number">MM / 001</div>
+        <p class="eyebrow">Women's Eastern wear</p>
+        <h1>Colour, craft and<br>everyday elegance.</h1>
+        <p class="hero-text">Unstitched three-piece suits in lawn, doria and brosha. Choose the print or embroidery you love and have it stitched the way you like.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#collection">Shop the collection</a>
+          <a class="button button-ghost" href="#ordering">How ordering works</a>
         </div>
+        <p class="hero-note">An independent Pakistani label. Seven designs in our first collection.</p>
+      </div>
+      <div class="hero-art">
+        <div class="arch-frame">
+          <img src="assets/products/mm-003-1.jpg" alt="Turquoise floral digital printed lawn suit styled with a voile dupatta" width="794" height="1400" fetchpriority="high">
+        </div>
+        <a class="hero-tag" href="#collection" data-open-product="mm-003">
+          <span>Turquoise Floral Digital Printed Lawn Suit</span>
+          <strong data-price-for="mm-003"></strong>
+        </a>
       </div>
     </section>
 
-    <section class="intro-strip">
-      <span>CURATED WITH CARE</span><span class="strip-line"></span><span>WOMEN'S THREE-PIECE SUITS</span><span class="strip-line"></span><span>MADE TO BE YOURS</span>
+    <section class="trust-strip" aria-label="What to expect">
+      <p>Unstitched fabric, three pieces in every suit</p>
+      <p>Real fabric photos with every design</p>
+      <p>Orders confirmed by a person before dispatch</p>
     </section>
 
     <section class="collection section-wrap" id="collection">
       <div class="section-heading">
-        <div><p class="eyebrow">THE EDIT</p><h2>Our collection</h2></div>
-        <p class="section-description">Explore the pieces currently available. Product details and prices will be added after our inventory verification.</p>
+        <div>
+          <h2>The first collection</h2>
+          <p class="section-description">Seven suits, each with a styled look and close-ups of the actual fabric. Tap a design to see every piece.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter designs">
+          <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="Embroidered" aria-pressed="false">Embroidered</button>
+          <button type="button" class="chip" data-filter="Printed" aria-pressed="false">Printed</button>
+        </div>
       </div>
       <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      <p class="photo-note">Styled photos are visual references of how the suit can look once stitched. Please use the close-up fabric photos to judge colour and print, as colours can vary slightly on different screens.</p>
+    </section>
+
+    <section class="ordering section-wrap" id="ordering">
+      <h2>How ordering works</h2>
+      <ol class="steps">
+        <li><h3>Choose your suit</h3><p>Add designs to your bag, or message us about a design you like.</p></li>
+        <li><h3>Send your enquiry</h3><p>Your name, number and address open as a WhatsApp message to us. No card details are needed on this site.</p></li>
+        <li><h3>We confirm with you</h3><p>We confirm availability, delivery charges and timing personally before anything is dispatched.</p></li>
+      </ol>
     </section>
 
     <section class="story" id="story">
-      <div class="story-mark">MM</div>
+      <div class="story-mark" aria-hidden="true">MM</div>
       <div class="story-copy">
-        <p class="eyebrow">A NOTE FROM MM CLOTHING</p>
-        <h2>Good style begins<br>with thoughtful choices.</h2>
-        <p>MM Clothing is an independent clothing label focused on women's Eastern wear. We are building our online store with care, clear product information and personal customer service.</p>
-        <p>Our collection is being carefully catalogued. We will publish each design only when its availability, details and price are confirmed.</p>
+        <h2>Good style begins with thoughtful choices.</h2>
+        <p>MM Clothing is an independent label for women's Eastern wear. We choose each design ourselves and photograph the real fabric, so you can see the embroidery, the print and the dupatta before you order.</p>
+        <p>Questions about colour, fabric or stitching? Message us before you order. We would rather answer ten questions than have you unsure about one.</p>
       </div>
     </section>
 
-    <section class="service-row">
-      <article><span class="service-icon">01</span><h3>Clear product details</h3><p>We aim to describe every item accurately before you order.</p></article>
-      <article><span class="service-icon">02</span><h3>Personal assistance</h3><p>Questions about a design? Contact us before placing an order.</p></article>
-      <article><span class="service-icon">03</span><h3>Order confirmation</h3><p>Orders are reviewed and confirmed personally before dispatch.</p></article>
-    </section>
-
     <section class="contact section-wrap" id="contact">
-      <div><p class="eyebrow">LET'S CONNECT</p><h2>We're here to help.</h2><p>For product enquiries and order assistance, contact MM Clothing.</p></div>
+      <div>
+        <h2>We're here to help.</h2>
+        <p>For product questions and order help, message MM Clothing on WhatsApp.</p>
+      </div>
       <div class="contact-actions">
-        <a class="button button-dark" id="contactWhatsapp" href="#contact">WhatsApp us <span>↗</span></a>
-        <p id="contactStatus" class="small-note">Our business contact details will be added before launch.</p>
+        <a class="button button-dark" id="contactWhatsapp" href="#contact">Message us on WhatsApp</a>
+        <p id="contactStatus" class="small-note">Our WhatsApp number will be added here before launch.</p>
+        <p class="social-links" id="socialLinks"></p>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <a class="footer-brand" href="#home"><img src="mm-monogram.jpg" alt="" /> <span>MM CLOTHING</span></a>
-    <p>© <span id="year"></span> MM Clothing. All rights reserved.</p>
-    <div class="footer-links"><a href="shipping.html">Shipping & Returns</a><a href="privacy.html">Privacy</a></div>
+    <a class="footer-brand" href="#home"><img src="mm-monogram.jpg" alt="" width="32" height="32"> <span>MM CLOTHING</span></a>
+    <p>&copy; <span id="year"></span> MM Clothing. All rights reserved.</p>
+    <div class="footer-links"><a href="shipping.html">Shipping &amp; Returns</a><a href="privacy.html">Privacy</a></div>
   </footer>
+
+  <dialog id="productDialog" class="product-dialog" aria-labelledby="pdTitle">
+    <button class="dialog-close" id="pdClose" type="button" aria-label="Close">&times;</button>
+    <div class="pd-grid">
+      <div class="pd-gallery">
+        <div class="pd-main"><img id="pdMain" src="" alt=""></div>
+        <div class="pd-thumbs" id="pdThumbs"></div>
+      </div>
+      <div class="pd-info">
+        <p class="pd-code" id="pdCode"></p>
+        <h2 id="pdTitle"></h2>
+        <p class="pd-price" id="pdPrice"></p>
+        <div id="pdDesc" class="pd-desc"></div>
+        <dl class="pd-details" id="pdDetails"></dl>
+        <p class="small-note">Unstitched fabric. Availability and delivery charges are confirmed personally before dispatch.</p>
+        <div class="pd-actions">
+          <button class="button button-dark" id="pdAdd" type="button">Add to bag</button>
+          <a class="button button-ghost" id="pdAsk" href="#contact">Ask about this design</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
   <div class="cart-overlay" id="cartOverlay" hidden>
     <div class="cart-backdrop" id="closeCartBackdrop"></div>
-    <aside class="cart-panel" aria-label="Shopping bag">
-      <div class="cart-head"><h2>Your bag</h2><button id="closeCart" aria-label="Close bag">×</button></div>
+    <aside class="cart-panel" role="dialog" aria-modal="true" aria-label="Shopping bag">
+      <div class="cart-head"><h2>Your bag</h2><button id="closeCart" type="button" aria-label="Close bag">&times;</button></div>
       <div id="cartItems" class="cart-items"></div>
       <div class="cart-bottom">
         <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">Rs. 0</strong></div>
         <p class="small-note">Delivery charges, availability and final order details are confirmed personally.</p>
         <form id="checkoutForm" class="checkout-form">
           <label>Your name<input name="name" autocomplete="name" required placeholder="Full name"></label>
-          <label>WhatsApp number<input name="phone" autocomplete="tel" required placeholder="03XXXXXXXXX"></label>
-          <label>City and delivery address<textarea name="address" required rows="3" placeholder="Your complete delivery address"></textarea></label>
-          <button class="button button-dark full-width" type="submit">Send order enquiry</button>
-          <p class="small-note" id="checkoutNotice">This sends an order enquiry, not an automatic payment or confirmed order.</p>
+          <label>WhatsApp number<input name="phone" autocomplete="tel" inputmode="tel" required placeholder="03XXXXXXXXX"></label>
+          <label>City and delivery address<textarea name="address" autocomplete="street-address" required rows="3" placeholder="Your complete delivery address"></textarea></label>
+          <button class="button button-dark full-width" type="submit">Send order enquiry on WhatsApp</button>
+          <p class="small-note" id="checkoutNotice">This opens a WhatsApp message to us. It is an enquiry, not a payment or a confirmed order.</p>
         </form>
       </div>
     </aside>
